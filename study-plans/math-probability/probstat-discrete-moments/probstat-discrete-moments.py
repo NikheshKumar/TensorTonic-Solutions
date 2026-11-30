@@ -11,7 +11,7 @@ def discrete_moments(values: list, probabilities: list) -> list:
 
     m2 = np.sum((values**2)*probabilities)
 
-    var = m2 - m1**2
+    var = max(0.0, m2 - m1**2)
 
-    return [m1, m2, var, np.sqrt(var)]
+    return [np.round(t,4) for t in [m1, m2, var, np.sqrt(var)]]
     
