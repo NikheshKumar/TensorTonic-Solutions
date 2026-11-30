@@ -9,7 +9,7 @@ def directional_derivative_analysis(w: list, v: list) -> dict:
 
     grad = np.asarray([2.0 * w[0], 6.0 * w[1]], dtype=np.float64)
 
-    d = float(grad @ v)
+    d = np.dot(grad, v)
 
     norm = np.linalg.norm(grad)
     
