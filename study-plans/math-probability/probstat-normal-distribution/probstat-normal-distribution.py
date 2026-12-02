@@ -10,8 +10,11 @@ def normal_distribution(mu: float, sigma: float, x: float) -> dict:
 
     pdf = norm.pdf(z) / sigma
 
-    prob = norm.cdf(1.0) - norm.cdf(-1.0)
+    prob = norm.cdf(mu+sigma, loc=mu, scale=sigma) - norm.cdf(mu-sigma, loc=mu, scale=sigma)
 
-    return {"cdf":cdf, "pdf":pdf, "prob_within_1_std":prob, "z_score":z}
+    def f(z):
+        return round(float(z), 4)
+
+    return {"cdf":f(cdf), "pdf":f(pdf), "prob_within_1_std":f(prob), "z_score":f(z)}
 
     
