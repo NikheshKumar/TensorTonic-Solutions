@@ -509,6 +509,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Balance Reconstruction and Sparsity |  | https://www.tensortonic.com/projects/sae-feature-lab/sae-reconstruction-sparsity-loss |
 | Build the Scaled Similarity Matrix |  | https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix |
 | Causal Self-Attention with a Mask |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-causal-attention |
+| Multi-Head Causal Attention: Split and Merge |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-multi-head-attention |
 | Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
 | Data Augmentation | Implement AlexNet image augmentation operations for deterministic crops, horizontal flips, and intensity changes. | https://www.tensortonic.com/research/alexnet/alexnet-augmentation |
 | AlexNet Convolution Layer | Implement an AlexNet convolutional layer with learned filters, bias, stride, padding, and multi-channel outputs. | https://www.tensortonic.com/research/alexnet/alexnet-conv-layers |
