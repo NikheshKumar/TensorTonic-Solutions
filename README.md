@@ -509,6 +509,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement the SAE Forward Pass |  | https://www.tensortonic.com/projects/sae-feature-lab/sae-forward-pass |
 | Balance Reconstruction and Sparsity |  | https://www.tensortonic.com/projects/sae-feature-lab/sae-reconstruction-sparsity-loss |
 | Build the Scaled Similarity Matrix |  | https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix |
+| Merge the Most Frequent Pair |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-bpe-merge-step |
 | Causal Self-Attention with a Mask |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-causal-attention |
 | Multi-Head Causal Attention: Split and Merge |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-multi-head-attention |
 | Precision, Recall and F1 per Frame |  | https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1 |
