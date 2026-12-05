@@ -503,6 +503,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Grouped-Query Attention |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-grouped-query-attention |
 | Sliding Window Causal Mask |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-sliding-window-mask |
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
+| Size the KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-capacity |
 | Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
 | Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
