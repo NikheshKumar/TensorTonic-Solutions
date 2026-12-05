@@ -501,6 +501,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
 | Safe Softmax with Masked Rows |  | https://www.tensortonic.com/projects/flash-attention/flash-safe-softmax |
 | Sliding Window Causal Mask |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-sliding-window-mask |
+| Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
 | Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
 | Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
