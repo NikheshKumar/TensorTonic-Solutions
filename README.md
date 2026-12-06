@@ -501,6 +501,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
 | Score a Reply with Its Log-Probability |  | https://www.tensortonic.com/projects/dpo-alignment/dpo-sequence-logprob |
 | Safe Softmax with Masked Rows |  | https://www.tensortonic.com/projects/flash-attention/flash-safe-softmax |
+| Write the Clipped GRPO Loss |  | https://www.tensortonic.com/projects/grpo-verifiable/grpo-clipped-loss |
 | Grouped-Query Attention |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-grouped-query-attention |
 | Sliding Window Causal Mask |  | https://www.tensortonic.com/projects/hybrid-attention/hybrid-sliding-window-mask |
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
