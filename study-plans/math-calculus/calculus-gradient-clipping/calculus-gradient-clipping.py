@@ -19,7 +19,7 @@ def gradient_clipping(gradients: list, max_norm: float) -> dict:
 
     clipped_global_norm = float(global_norm * scale)
 
-    was_clipped = global_norm > max_norm    
+    was_clipped = bool(global_norm > max_norm)
 
     if clipped_global_norm > 0.0 and global_norm > 0.0:
         flat_clipped_g = np.concatenate([c.ravel() for c in clipped_g])
