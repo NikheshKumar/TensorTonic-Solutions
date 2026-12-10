@@ -15,7 +15,7 @@ def router_losses(logits: torch.Tensor, k: int) -> dict:
 
     P = torch.mean(p, dim=0)
 
-    balance = E * torch.sum(f*P, dim=-1)
+    balance = float(E * torch.sum(f*P, dim=-1))
 
     z = torch.logsumexp(logits, dim=-1)
     z = float(torch.mean(z**2, dim=0).item())
