@@ -511,6 +511,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
 | Size the KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-capacity |
 | Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
+| Load-Balancing Loss and Router z-loss |  | https://www.tensortonic.com/projects/mixture-of-experts/moe-router-losses |
 | Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
 | Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
