@@ -11,8 +11,8 @@ def llada_forward_masking(clean_ids: torch.Tensor, mask_ratios: torch.Tensor, un
 
     i = torch.arange(L, dtype=clean_ids.dtype)
 
-    mask = ((uniform_draws < p[:, None]).to(dt) * (i >= prompt_lengths[:, None])).bool()
+    mask = (uniform_draws < p[:, None]) & (i >= prompt_lengths[:, None])
 
-    x = torch.where(mask.to(dt)==1, mask_id, clean_ids)
+    x = torch.where(mask, mask_id, clean_ids)
 
     return x, mask, p
