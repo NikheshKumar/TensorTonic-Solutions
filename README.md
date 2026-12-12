@@ -625,6 +625,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Multi-Teacher On-Policy Distillation | Implement Kimi K3 multi-teacher on-policy distillation by gathering teacher logits and returning token-level losses. | https://www.tensortonic.com/research/kimik3/k3-multi-teacher-opd |
 | Per-Head Muon | Implement Kimi K3 per-head Muon updates with momentum accumulation and Newton-Schulz orthogonalization. | https://www.tensortonic.com/research/kimik3/k3-per-head-muon |
 | SiTU-GLU | Implement Kimi K3 SiTU-GLU by combining sigmoid-tanh gated activations with an elementwise linear branch. | https://www.tensortonic.com/research/kimik3/k3-situ-glu |
+| Classifier-Free Guidance | Build LLaDA's unsupervised classifier-free guidance by masking the prompt, batching both branches and extrapolating logits. | https://www.tensortonic.com/research/llada/llada-classifier-free-guidance |
 | Forward Masking | Build LLaDA's discrete forward process that masks tokens at one shared random ratio while keeping SFT prompts intact. | https://www.tensortonic.com/research/llada/llada-forward-masking |
 | Random Remasking | Build LLaDA's random remasking sampler that reveals masked tokens step by step and remasks each new prediction with probability s over t. | https://www.tensortonic.com/research/llada/llada-random-remasking |
 | Llama 3 Transformer Block | Assemble a Llama Transformer block with RMSNorm, grouped-query attention, SwiGLU, and residual connections. | https://www.tensortonic.com/research/llama/llama-block |
