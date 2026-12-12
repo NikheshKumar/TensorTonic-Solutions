@@ -5,44 +5,42 @@ def gaussian_naive_bayes(X_train: list, y_train: list, X_test: list) -> list:
     Returns a predicted class label for every test sample.
     """
     # Write code here
-    
-    classes = set(y_train)
-    sorted_classes = sorted(classes)
     N, D = len(X_train), len(X_train[0])
+    k = 2.0 * math.pi
     eps = 1e-9
 
+    unique_classes = set(y_train)
+
     priors = {}
-    means = {}
-    var = {}
+    mu = {c: [0.0] * D for c in unique_classes}
+    var = {c: [0.0] * D for c in unique_classes}
+        
 
-    for c in classes:
+    for c in unique_classes:
+        
         X_c = [X_train[i] for i in range(N) if y_train[i] == c]
-        priors[c] = len(X_c) / N
-        means[c]  = [sum(X_c[i][j] for i in range(len(X_c))) / len(X_c) for j in range(D)]
-        var[c]    = [sum((X_c[i][j] - means[c][j]) ** 2.0 for i in range(len(X_c))) / len(X_c) + eps for j in range(D)]
+        n_c = len(X_c)
+        priors[c] = n_c / len(y_train)
 
-    pred = [0] * len(X_test)
+        mu[c]  = [sum(X_c[i][j] for i in range(len(X_c))) / len(X_c) for j in range(D)]
+        var[c]    = [sum((X_c[i][j] - mu[c][j]) ** 2.0 for i in range(len(X_c))) / len(X_c) + eps for j in range(D)]
 
-    for i in range(len(X_test)):
-        
-        best_c = None
-        best_score = -float("inf")
-        
-        for c in classes:
-            score = math.log(priors[c])
+            
+
+    y_pred = []
+
+    for x in X_test:
+
+        posteriors = []
+        for c in unique_classes:
+            log_posterior = math.log(priors[c])
             for j in range(D):
-                mu    = means[c][j]
-                v = var[c][j]
-                score += -0.5 * math.log(2.0 * math.pi * v) - (X_test[i][j] - mu) ** 2.0 / (2.0 * v)
-                         
-            if score > best_score:
-                best_score = score
-                best_c = c
+                log_posterior -= 0.5 * math.log(k*var[c][j])
+                log_posterior -= (x[j] - mu[c][j])**2/ (2.0 * var[c][j])
 
-        pred[i] = best_c
+            posteriors.append((c, log_posterior))
 
-    return pred
+        posteriors.sort(key = lambda x:-x[1])
+        y_pred.append(posteriors[0][0])
 
-    
-        
-        
+    return y_pred
