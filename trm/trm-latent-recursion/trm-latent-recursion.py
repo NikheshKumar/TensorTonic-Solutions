@@ -15,12 +15,8 @@ def latent_recursion(x: torch.Tensor, y: torch.Tensor, z: torch.Tensor, n: int, 
     """
     Returns the refined answer, the final latent, and the stacked latent history.
     """
-    B, L, D = x.shape
-    dt = x.dtype
-    device = x.device
     latent_history = []
         
-
     for i in range(n):
         z = tiny_net(x+y+z, params)
         latent_history.append(z)
