@@ -1,20 +1,16 @@
-def linear_layer_forward(X, W, b):
+def linear_layer_forward(X: list, W: list, b: list) -> list:
     """
-    Compute the forward pass of a linear (fully connected) layer.
+    Returns the affine transformation for every input row.
     """
     # Write code here
-    import numpy as np 
+    Y = [[0]*len(W[0]) for _ in range(len(X))]
 
-    X = np.asarray(X, dtype=float)
-    W = np.asarray(W, dtype=float)
-    b = np.asarray(b, dtype=float)
+    cols = list(zip(*W))
+    
+    for i in range(len(X)):
+        for j in range(len(W[0])):
+            Y[i][j] = sum(x*w for x,w in zip(X[i], cols[j])) + b[j]
 
-    n, d_in = X.shape
-    d_in, d_out = W.shape
-
-    Y = [[0.0 for _ in range(d_out)]for _ in range(n)]
-    for i in range(n):
-        for j in range(d_out):
-            Y[i][j] = sum( X[i][k] * W[k][j] for k in range(d_in) ) + b[j]
 
     return Y
+            
