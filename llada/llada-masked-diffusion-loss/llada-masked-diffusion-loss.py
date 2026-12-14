@@ -12,9 +12,9 @@ def llada_masked_diffusion_loss(logits: torch.Tensor, clean_ids: torch.Tensor, m
 
     weighted_loss = -torch.log_softmax(logits, dim=-1)
 
-    weighted_loss = torch.gather(weighted_loss, dim=-1, index=clean_ids[:, :, None])
+    weighted_loss = torch.gather(weighted_loss, dim=-1, index=clean_ids.unsqueeze(-1))
 
-    weighted_loss = weighted_loss.squeeze(-1) * mask / mask_prob[:, None]
+    weighted_loss = weighted_loss.squeeze(-1) * mask / mask_prob.unsqueeze(-1)
 
     batch_loss = weighted_loss.sum(dim=-1, keepdim=True).squeeze(-1) / resp_len
 
