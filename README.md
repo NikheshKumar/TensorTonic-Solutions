@@ -579,6 +579,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | GAN Loss Functions | Compute numerically stable binary cross-entropy losses for the GAN generator and discriminator objectives. | https://www.tensortonic.com/research/gan/gan-loss |
 | Mode Collapse Detection | Detect GAN mode collapse by measuring diversity across generated samples and flagging low-variance outputs. | https://www.tensortonic.com/research/gan/gan-mode-collapse |
 | GAN Training Loop | Implement one GAN training iteration with separate discriminator and generator forward and update steps. | https://www.tensortonic.com/research/gan/gan-training-loop |
+| Gated Delta Rule as Online Learning | Compare one step of linear attention, Mamba2, Longhorn, DeltaNet and the gated delta rule as closed-form online learning updates. | https://www.tensortonic.com/research/gateddeltanet/gdn-online-learning-updates |
 | Gemma 3 Attention Sublayer | Implement a Gemma 3 attention block with QK normalization, rotary embeddings, and global or sliding-window masks. | https://www.tensortonic.com/research/gemma3/gemma3-attention-block |
 | Full Gemma 3 Transformer Block | Assemble a Gemma 3 Transformer block with normalized attention, gated feed-forward computation, and residual paths. | https://www.tensortonic.com/research/gemma3/gemma3-full-block |
 | Local and Global Layer Routing | Route Gemma 3 layers between global and local attention according to the configured layer pattern. | https://www.tensortonic.com/research/gemma3/gemma3-layer-routing |
