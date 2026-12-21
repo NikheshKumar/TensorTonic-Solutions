@@ -1,16 +1,14 @@
-def ordinal_encoding(values, ordering):
+def ordinal_encoding(values: list, ordering: list) -> list:
     """
-    Encode categorical values using the provided ordering.
+    Returns the ordinal index of every input value.
     """
     # Write code here
-    import numpy as np 
+    dictionary = {c:i for i,c in enumerate(ordering)}
 
-    values = np.asarray(values)
+    ans = []
 
-    d = {ordering[i]:i for i in range(len(ordering))}
-
-    ans = [d[v] for v in values]
+    for v in values:
+        ans.append(dictionary[v])
 
     return ans
-
-    
+        
