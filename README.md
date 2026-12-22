@@ -43,7 +43,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Evaluate a Scalar Neuron | Evaluate a scalar PyTorch tanh neuron from aligned inputs, weights, and bias using promoted floating-point types. | https://www.tensortonic.com/problems/autograd-l04-neuron-forward |
 | Differentiate a Tanh Activation | Evaluate scalar tanh and manually combine its local derivative with an upstream gradient. | https://www.tensortonic.com/problems/autograd-l04-tanh-forward-backward |
 | Evaluate a Dense Layer | Evaluate a PyTorch layer of independent scalar neurons sharing one input vector, with optional elementwise tanh. | https://www.tensortonic.com/problems/autograd-l07-dense-layer-forward |
-| Build a Scalar Neuron Module | Evaluate a supplied scalar PyTorch neuron in linear or tanh mode while preserving the input dtype and device. | https://www.tensortonic.com/problems/autograd-l07-scalar-neuron-module |
+| Choose a Neuron’s Activation | Evaluate a supplied scalar PyTorch neuron in linear or tanh mode while preserving the input dtype and device. | https://www.tensortonic.com/problems/autograd-l07-scalar-neuron-module |
 | Average Pooling 2D | Apply non-overlapping 2D average pooling to rectangular feature maps while discarding incomplete edge windows. | https://www.tensortonic.com/problems/average-pooling-2d |
 | Bag-of-Words Vector | Build a NumPy bag-of-words count vector from an ordered vocabulary while ignoring out-of-vocabulary tokens. | https://www.tensortonic.com/problems/bag-of-words |
 | Baseline Predictor | Predict collaborative-filtering ratings from the global mean plus user and item rating biases. | https://www.tensortonic.com/problems/baseline-predictor |
@@ -629,6 +629,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Multi-Teacher On-Policy Distillation | Implement Kimi K3 multi-teacher on-policy distillation by gathering teacher logits and returning token-level losses. | https://www.tensortonic.com/research/kimik3/k3-multi-teacher-opd |
 | Per-Head Muon | Implement Kimi K3 per-head Muon updates with momentum accumulation and Newton-Schulz orthogonalization. | https://www.tensortonic.com/research/kimik3/k3-per-head-muon |
 | SiTU-GLU | Implement Kimi K3 SiTU-GLU by combining sigmoid-tanh gated activations with an elementwise linear branch. | https://www.tensortonic.com/research/kimik3/k3-situ-glu |
+| Bidirectional Mask Predictor | Build LLaDA's bidirectional mask-predictor attention with no causal mask and an additive key-padding bias. | https://www.tensortonic.com/research/llada/llada-bidirectional-mask-predictor |
 | Classifier-Free Guidance | Build LLaDA's unsupervised classifier-free guidance by masking the prompt, batching both branches and extrapolating logits. | https://www.tensortonic.com/research/llada/llada-classifier-free-guidance |
 | Forward Masking | Build LLaDA's discrete forward process that masks tokens at one shared random ratio while keeping SFT prompts intact. | https://www.tensortonic.com/research/llada/llada-forward-masking |
 | Low-Confidence Remasking | Build LLaDA's default sampler that reveals a fixed number of its most confident masked predictions at every reverse step. | https://www.tensortonic.com/research/llada/llada-low-confidence-remasking |
