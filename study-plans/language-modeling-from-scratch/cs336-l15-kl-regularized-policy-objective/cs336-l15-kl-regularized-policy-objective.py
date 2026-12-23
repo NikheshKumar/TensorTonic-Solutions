@@ -9,8 +9,10 @@ def kl_regularized_policy_objective(
     """
     B, T = policy_log_probs.shape
     device = policy_log_probs.device
+
+    diff = policy_log_probs.double()-reference_log_probs.double()
     
-    ssd = torch.sum(response_mask * (policy_log_probs.double() - reference_log_probs.double()), dim=-1)
+    ssd = torch.where(response_mask, diff, torch.zeros_like(diff)).sum(dim=-1)
 
     penalized_reward = rewards.double() - beta * ssd
 
